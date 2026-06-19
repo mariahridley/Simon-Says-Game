@@ -9,6 +9,11 @@ If the player enters an incorrect sequence, a dedicated red error LED illuminate
 
 This project demonstrates the integration of embedded systems components, including input handling, LED control, sequence generation, user feedback mechanisms, and LCD-based user interaction.
 
+## Video Demonstration
+
+Watch the project demo here:
+https://drive.google.com/file/d/1oVWCVh8Mm3J6yTUHP9Ioi9s-bqDKMcEc/view?usp=drive_link 
+
 ## Components
 
 - LCD Display (status messages and score display)
@@ -41,5 +46,4 @@ But next time, I would add:
 - Buzzer
 - Moving LCD text
 - Reset button
-
 
